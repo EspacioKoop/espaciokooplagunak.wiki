@@ -24,7 +24,7 @@ completadas y verificadas). Detalle en [[Roadmap]].
 - Asistente de instalación: `python3 tools/instalar.py`.
 - Módulo de Foundry (v11.302 verificado) para el GM: estado de nave en vivo,
   destino/ETA, pausa/reanudación, y llegada del trayecto anotada una sola vez
-  en el Journal.
+  en el diario de Foundry.
 - Escenario propio: «Lagunak: Primera guardia» (`scenario_90`), con modo de
   prueba individual.
 

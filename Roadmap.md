@@ -2,7 +2,7 @@
 
 El roadmap canónico (con cada casilla y su evidencia) vive en el
 [README](https://github.com/VaroTv7/espaciokooplagunak/blob/main/README.md#roadmap).
-Esta página es el resumen orientativo. Actualizada: 2026-07-14.
+Esta página es el resumen orientativo. Actualizada: 2026-07-17.
 
 | Fase | Qué es | Estado |
 |---|---|---|
@@ -17,24 +17,23 @@ Esta página es el resumen orientativo. Actualizada: 2026-07-14.
 
 Hitos verticales ya cerrados:
 
-- Estado de nave visible para el GM (polling autenticado).
-- Llegada de «Primera guardia» deduplicada en Journal.
+- Estado de nave visible para el GM (sondeo autenticado).
+- Llegada de «Primera guardia» deduplicada en el diario de Foundry.
 - Destino y ETA en `/v1/state` y en la ventana de Foundry.
 - Pausa/reanudación de extremo a extremo (la aceleración queda pendiente
   porque la API Lua del juego no la expone).
-
-En revisión ahora mismo:
-
-- **Mapa vivo Neo Geo** — ventana GM con starfield, parallax y contactos
-  ([PR #73](https://github.com/VaroTv7/espaciokooplagunak/pull/73)).
+- **Mapa vivo Neo Geo** — ventana GM con campo de estrellas, paralaje y
+  contactos ([PR #73](https://github.com/VaroTv7/espaciokooplagunak/pull/73), fusionado 2026-07-14).
 - **Avería como palanca del GM** — `set_system_health` + coolant/repair_crew
-  ([PR #81](https://github.com/VaroTv7/espaciokooplagunak/pull/81)).
-- **Acciones de tempo cubiertas por tests** ([PR #72](https://github.com/VaroTv7/espaciokooplagunak/pull/72)).
-- **Campañas y personajes enlazados en el editor** ([PR #71](https://github.com/VaroTv7/espaciokooplagunak/pull/71)).
+  ([PR #81](https://github.com/VaroTv7/espaciokooplagunak/pull/81), fusionado 2026-07-14).
+- **Acciones de tempo cubiertas por tests** ([PR #72](https://github.com/VaroTv7/espaciokooplagunak/pull/72), fusionado 2026-07-14).
+- **Campañas y personajes enlazados en el editor** ([PR #71](https://github.com/VaroTv7/espaciokooplagunak/pull/71), fusionado 2026-07-14).
+- **Puestos y permisos por jugador** — elección de puesto por jugador y
+  corrección GM ([PR #163](https://github.com/VaroTv7/espaciokooplagunak/pull/163), fusionado con smoke humano registrado).
 
 Pendiente de la fase (sin empezar): gestión de motores/combustible/recursos,
-puestos y permisos por jugador, encuentros inyectados por el GM, y la sesión
-completa de *Spelljammer* como criterio de salida.
+encuentros inyectados por el GM, y la sesión completa de *Spelljammer* como
+criterio de salida.
 
 ## Verificaciones manuales pendientes
 

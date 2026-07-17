@@ -44,7 +44,7 @@ cd bridge && pip install -r requirements-dev.txt && pytest
 node --test foundry-module/tests/*.test.mjs
 ```
 
-## CI (seis workflows)
+## CI (nueve workflows)
 
 | Workflow | Cubre |
 |---|---|
@@ -53,6 +53,9 @@ node --test foundry-module/tests/*.test.mjs
 | `foundry-module.yml` | Suite Node del módulo |
 | `tools.yml` | Tests de `tools/` |
 | `codeql.yml` | Análisis estático |
+| `semgrep.yml` | Análisis estático (reglas Semgrep) |
+| `trivy.yml` | Escaneo de vulnerabilidades de las imágenes Docker |
+| `label.yml` | Etiquetado automático de PR según rutas modificadas |
 | `docker-publish.yml` | Publica imágenes en GHCR con tag `v*` (actions fijadas por SHA) |
 
 ## Flujo de trabajo
