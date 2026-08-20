@@ -2,38 +2,41 @@
 
 El roadmap canónico (con cada casilla y su evidencia) vive en el
 [README](https://github.com/VaroTv7/espaciokooplagunak/blob/main/README.md#roadmap).
-Esta página es el resumen orientativo. Actualizada: 2026-07-17.
+Esta página es el resumen orientativo. Actualizada: **2026-08-20**.
+
+> **Por qué esta página ya no enumera PRs.** Los enumeró hasta el #83 y se quedó
+> parada un mes mientras el repositorio llegaba al #637. Una lista de hitos
+> fusionados envejece más rápido de lo que nadie la mantiene, así que aquí van
+> los frentes abiertos, que cambian mucho más despacio.
 
 | Fase | Qué es | Estado |
 |---|---|---|
 | 0 — Base colaborativa | Historial, licencia, normas, CI del fork | ✅ Completada |
 | 1 — Primera iteración jugable | Compilación propia, escenario propio, dos puestos conectados | ✅ Completada |
 | 2 — Docker y API segura | Servidor headless reproducible + puente con contrato v0 | ✅ Completada y verificada; flecos cerrados (smoke en CI #74, imágenes GHCR #83) |
-| 3 — Integración con Foundry VTT | Módulo GM, trayectos, eventos, gestión de nave | 🔶 **En curso** |
+| 3 — Integración con Foundry VTT | Puestos para toda la tripulación, espacios andables, kit de escenas y editor | 🔶 **En curso** |
 | 4 — Experiencia cooperativa | Campaña, editor completo, accesibilidad, política de versiones | ⬜ Pendiente |
 | 5 — Distribución mantenible | Artefactos automatizados, notas de versión, cadencia con upstream | ⬜ Pendiente |
 
-## Fase 3 en detalle
+## Fase 3: en qué frentes se trabaja
 
-Hitos verticales ya cerrados:
+- **Puestos de la tripulación.** Los ocho puestos de la matriz de autoridad
+  emiten sus órdenes por la lista blanca versionada del puente, nunca por la API
+  heredada. Con asistencia entre puestos y minijuegos deterministas por semilla.
+- **Espacios por los que se anda dentro de la nave**, en 3D retro de consola de
+  los 90: camarotes, luminarias y un minimapa con la tripulación.
+- **Kit de escenas y catálogo de assets con procedencia.** Una playa y una sala
+  de museo como bancos de pruebas. Regla dura: nada de arte ajeno sin ficha, y la
+  cartela no puede mentir sobre lo que hay delante.
+- **Editor de campañas, mapas, personajes y naves**, en su primera fase.
 
-- Estado de nave visible para el GM (sondeo autenticado).
-- Llegada de «Primera guardia» deduplicada en el diario de Foundry.
-- Destino y ETA en `/v1/state` y en la ventana de Foundry.
-- Pausa/reanudación de extremo a extremo (la aceleración queda pendiente
-  porque la API Lua del juego no la expone).
-- **Mapa vivo Neo Geo** — ventana GM con campo de estrellas, paralaje y
-  contactos ([PR #73](https://github.com/VaroTv7/espaciokooplagunak/pull/73), fusionado 2026-07-14).
-- **Avería como palanca del GM** — `set_system_health` + coolant/repair_crew
-  ([PR #81](https://github.com/VaroTv7/espaciokooplagunak/pull/81), fusionado 2026-07-14).
-- **Acciones de tempo cubiertas por tests** ([PR #72](https://github.com/VaroTv7/espaciokooplagunak/pull/72), fusionado 2026-07-14).
-- **Campañas y personajes enlazados en el editor** ([PR #71](https://github.com/VaroTv7/espaciokooplagunak/pull/71), fusionado 2026-07-14).
-- **Puestos y permisos por jugador** — elección de puesto por jugador y
-  corrección GM ([PR #163](https://github.com/VaroTv7/espaciokooplagunak/pull/163), fusionado con smoke humano registrado).
+### Deuda conocida, dicha aquí y no escondida
 
-Pendiente de la fase (sin empezar): gestión de motores/combustible/recursos,
-encuentros inyectados por el GM, y la sesión completa de *Spelljammer* como
-criterio de salida.
+- La playa y el museo **los abre solo el GM**: no cuelgan de ninguna puerta de la
+  nave, así que la tripulación no los pisa.
+- El museo tiene **18 estatuas 3D en el repositorio y enseña 3**. Lo que falta no
+  es licencia —todas CC0 con ficha— sino la cartela de cada pieza.
+- La **aceleración de tempo** sigue sin exponerse: la API Lua del juego no la da.
 
 ## Verificaciones manuales pendientes
 

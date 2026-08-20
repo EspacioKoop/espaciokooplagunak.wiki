@@ -19,14 +19,38 @@ completadas y verificadas). Detalle en [[Roadmap]].
 
 ## Qué funciona hoy
 
+*Puesto al día el 2026-08-20. Este resumen se queda corto en cuanto se trabaja
+un par de días: el estado que manda es el del
+[README](https://github.com/VaroTv7/espaciokooplagunak/blob/main/README.md).*
+
 - Servidor headless reproducible + puente seguro vía `docker compose`, o
   compilación nativa en Linux.
 - Asistente de instalación: `python3 tools/instalar.py`.
-- Módulo de Foundry (v11.302 verificado) para el GM: estado de nave en vivo,
-  destino/ETA, pausa/reanudación, y llegada del trayecto anotada una sola vez
-  en el diario de Foundry.
+- **Módulo de Foundry** (v0.4.0; Foundry v11, verificado en 11.302). Ya no es
+  solo un panel de GM:
+  - **Espacios operativos de puesto** para toda la tripulación, no solo para el
+    GM. Los **ocho** puestos de la matriz de autoridad —capitán, navegación,
+    ingeniería, sensores, comunicaciones, armas, enlace y control de daños—
+    emiten sus órdenes por una lista blanca versionada del puente, nunca por la
+    API heredada.
+  - **Asistencia entre puestos** con minijuegos de destreza deterministas por
+    semilla.
+  - **Espacios por los que se anda dentro de la nave**, en 3D retro de consola de
+    los 90: camarotes, luminarias, y un minimapa que muestra dónde está cada
+    tripulante.
+  - **Nivel de alerta compartido con toda la mesa**, incluido quien entra tarde.
+  - Estado en vivo, destino y ETA, bitácora deduplicada y primera fase del editor
+    de campañas.
 - Escenario propio: «Lagunak: Primera guardia» (`scenario_90`), con modo de
   prueba individual.
+
+### Lo que todavía NO hace, y conviene saberlo
+
+- La **playa** y la **sala del museo** existen, pero **la tripulación no las
+  visita**: no cuelgan de ninguna puerta de la nave, así que hoy las abre solo el
+  GM desde la barra de escena.
+- El museo tiene **18 estatuas 3D en el repositorio y enseña 3**. Lo que falta no
+  es licencia —todas son CC0 con su ficha— sino la cartela de cada pieza.
 
 ## Documentación canónica (en el repositorio)
 
